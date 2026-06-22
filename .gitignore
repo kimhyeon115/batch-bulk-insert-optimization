@@ -1,0 +1,11 @@
+target/
+*.class
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.factorypath
+.DS_Store
+*.db
+sensor_data_temp.txt
